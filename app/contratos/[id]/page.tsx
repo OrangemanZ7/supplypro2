@@ -29,7 +29,7 @@ export default async function ContratoDetalhesPage({ params }: Props) {
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-bold">Contrato {contrato.ano}</h1>
 
-        <Link href={`/contratos/${params.id}/editar`}>
+        <Link href={`/contratos/${id}/editar`}>
           <Button>Editar contrato</Button>
         </Link>
       </div>

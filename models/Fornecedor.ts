@@ -1,8 +1,8 @@
 // Fornecedor model in /models/Fornecedor.ts
 
-import mongoose from "mongoose";
+import mongoose, { Schema, model, models } from "mongoose";
 
-const FornecedorSchema = new mongoose.Schema(
+const FornecedorSchema = new Schema(
   {
     nome: { type: String, required: true },
     nomeFantasia: { type: String, required: true },
@@ -19,5 +19,4 @@ const FornecedorSchema = new mongoose.Schema(
   },
 );
 
-export default mongoose.models.Fornecedor ||
-  mongoose.model("Fornecedor", FornecedorSchema);
+export default models.Fornecedor || model("Fornecedor", FornecedorSchema);
